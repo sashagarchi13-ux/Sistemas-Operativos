@@ -1,4 +1,6 @@
 # Sistemas-Operativos
+![SO](img/SO.jpg)
+
 ## Indice
 1. Introducción
 2. Definición
